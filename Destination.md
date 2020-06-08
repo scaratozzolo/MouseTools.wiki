@@ -40,6 +40,6 @@ wdw.get_raw_facilities_data() # Returns the data from the couchbase facilities c
 
 For more information, run the following command from a terminal.
 ```Bash
-python -m pydoc MouseTools
+python -m pydoc MouseTools.Destination
 ```
 
