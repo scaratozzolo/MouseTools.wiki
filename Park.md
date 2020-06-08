@@ -16,14 +16,14 @@ Here are some of the Park class methods:
 mk.get_possible_ids() # Returns a list of possible ids that can be passed into the Park class
 
 # For wait times, you can get all wait times available for this destination.
-wdw.get_wait_times() # This will return a list of dictionaries in the form of id:wait time.
-wdw.get_wait_times_detailed() # This also returns a list of dictionaries but in the form of id:{wait_time, last_updated, name, status, entityType}.
-# The id is the key and can be used to create an Attraction object of Entertainment object.
+mk.get_wait_times() # This will return a list of dictionaries in the form of id:wait time.
+mk.get_wait_times_detailed() # This also returns a list of dictionaries but in the form of id:{wait_time, last_updated, name, status, entityType}. The id is the key and can be used to create an Attraction object of Entertainment object.
+
 # You can get entity type specific wait times also:
-wdw.get_attraction_wait_times()
-wdw.get_attraction_wait_times_detailed()
-wdw.get_entertainment_wait_times()
-wdw.get_entertainment_wait_times_detailed()
+mk.get_attraction_wait_times()
+mk.get_attraction_wait_times_detailed()
+mk.get_entertainment_wait_times()
+mk.get_entertainment_wait_times_detailed()
 
 # You can also get park hours.
 mk.get_hours() # Will return a tuple of datetime objects in the following order: operating open, operating close, extra magic hours open, extra magic hours close.
@@ -35,11 +35,11 @@ mk.get_hours(date = "2020-07-11")
 mk.get_status()
 
 # Data is gotten as JSON from Disney. You can access the raw data using:
-wdw.get_raw_data() # Returns the data from the global-facility-service
-wdw.get_raw_facilities_data() # Returns the data from the couchbase facilities channel.
+mk.get_raw_data() # Returns the data from the global-facility-service
+mk.get_raw_facilities_data() # Returns the data from the couchbase facilities channel.
 ```
 
 For more information, run the following command from a terminal.
 ```Bash
-python -m pydoc MouseTools
+python -m pydoc MouseTools.Park
 ```
