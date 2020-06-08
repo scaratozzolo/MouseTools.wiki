@@ -15,6 +15,8 @@ dlr = MouseTools.Destination(MouseTools.destinations.DLR_ID)
 
 Here are some of the Destination class methods:
 ```Python
+wdw.get_possible_ids() # Returns a list of possible ids that can be passed into the Destination class
+
 wdw.get_attraction_ids() # Returns a list of current attraction ids for the destination. These ids can be used to create Attraction objects
 wdw.get_entertainment_ids()
 wdw.get_park_ids()
