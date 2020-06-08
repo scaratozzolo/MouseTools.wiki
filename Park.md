@@ -11,7 +11,7 @@ mk = MouseTools.Park("80007944")
 epcot = MouseTools.Park(MouseTools.parks.EPCOT_ID)
 ```
 
-Here are some of the Destination class methods:
+Here are some of the Park class methods:
 ```Python
 mk.get_possible_ids() # Returns a list of possible ids that can be passed into the Park class
 
