@@ -24,7 +24,7 @@ wdw.get_entertainment_venue_ids()
 
 # For wait times, you can get all wait times available for this destination.
 wdw.get_wait_times() # This will return a list of dictionaries in the form of id:wait time.
-wdw.get_wait_times_detailed() # This also returns a list of dictionaries but in the form of id:{wait_time, last_updated, name, status}.
+wdw.get_wait_times_detailed() # This also returns a list of dictionaries but in the form of id:{wait_time, last_updated, name, status, entityType}.
 # The id is the key and can be used to create an Attraction object of Entertainment object.
 # You can get entity type specific wait times also:
 wdw.get_attraction_wait_times()
