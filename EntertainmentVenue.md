@@ -5,7 +5,10 @@ To start, create an EntertainmentVenueobject:
 import MouseTools
 ds = MouseTools.EntertainmentVenue(10460)
 # Or
-ds = MouseTools.EntertainmentVenue("10460")
+ds = MouseTools.EntertainmentVenue("10460", sync_on_init=True)
+# sync_on_init means sync the database with Disney on object instantiation. Default is True.
+# This parameter is helpful when creating many objects back to back as syncing only once is necessary.
+# Every class has this parameter.
 ```
 
 Here are some of the EntertainmentVenue class methods:
