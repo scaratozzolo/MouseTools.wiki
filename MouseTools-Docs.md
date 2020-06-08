@@ -1,5 +1,3 @@
-Welcome to the MouseTools wiki!
-
 This is where you can find all the documentation regarding this package.
 
 Find documentation on each class:
