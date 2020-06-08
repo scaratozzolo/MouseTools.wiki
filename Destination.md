@@ -10,7 +10,10 @@ wdw = MouseTools.Destination(80007798)
 wdw = MouseTools.Destination("80007798")
 
 # There are also predefined variables you can use.
-dlr = MouseTools.Destination(MouseTools.destinations.DLR_ID)
+dlr = MouseTools.Destination(MouseTools.destinations.DLR_ID, sync_on_init=True)
+# sync_on_init means sync the database with Disney on object instantiation. Default is True.
+# This parameter is helpful when creating many objects back to back as syncing only once is necessary.
+# Every class has this parameter.
 ```
 
 Here are some of the Destination class methods:
