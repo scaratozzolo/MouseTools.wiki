@@ -22,13 +22,13 @@ ds.get_attraction_wait_times_detailed()
 ds.get_entertainment_wait_times()
 ds.get_entertainment_wait_times_detailed()
 
-# You can also get park hours.
+# You can also get venue hours.
 ds.get_hours() # Will return a tuple of datetime objects in the following order: operating open, operating close, extra magic hours open, extra magic hours close.
 # This method can also take in a date parameter in the form of "YYYY-MM-DD" which return hours a specific day.
 ds.get_hours(date = "2020-07-11")
 # If there are no hours for that day it will return None. Same for extra magic hours.
 
-# Check what the operation status is of the park
+# Check what the operation status is of the venue
 ds.get_status()
 
 # Data is gotten as JSON from Disney. You can access the raw data using:
