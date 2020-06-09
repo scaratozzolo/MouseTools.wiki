@@ -32,3 +32,8 @@ get_coordinates()
 While many of these methods are shared, not every class has every one of these methods.
 
 I hope that most of these methods are self-explanatory. What they return might not be as much.
+
+For more information, run the following command from a terminal.
+```Bash
+python -m pydoc MouseTools.Destination
+```
