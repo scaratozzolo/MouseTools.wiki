@@ -3,9 +3,9 @@ The Attraction class allows you to get information regarding a specific attracti
 To start, create an Attraction object:
 ```Python
 import MouseTools
-pirates = MouseTools.Park(80010177)
+pirates = MouseTools.Attraction(80010177)
 # Or
-pirates = MouseTools.Park("80010177", sync_in_init=True)
+pirates = MouseTools.Attraction("80010177", sync_in_init=True)
 # sync_on_init means sync the database with Disney on object instantiation. Default is True.
 # This parameter is helpful when creating many objects back to back as syncing only once is necessary.
 # Every class has this parameter.
