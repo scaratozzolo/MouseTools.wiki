@@ -35,5 +35,5 @@ I hope that most of these methods are self-explanatory. What they return might n
 
 For more information, run the following command from a terminal.
 ```Bash
-python -m pydoc MouseTools.Destination
+python -m pydoc MouseTools
 ```
