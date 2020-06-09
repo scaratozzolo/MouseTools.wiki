@@ -4,7 +4,7 @@ Find documentation on each class:
 * [[Destination|Destination]]
 * [[Park|Park]]
 * [[EntertainmentVenue|EntertainmentVenue]]
-* Attraction
+* [[Attraction|Attraction]]
 * Entertainment
 * PointOfInterest
 * Character
