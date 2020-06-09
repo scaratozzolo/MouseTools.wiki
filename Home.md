@@ -9,7 +9,7 @@ Find documentation on each class:
 * PointOfInterest
 * Character
 
-Many of these classes share similar methods. Such as:
+Many of these classes share similar methods, such as:
 ```Python
 get_id()
 get_name()
@@ -29,5 +29,6 @@ get_raw_facilitystatus_data()
 get_status()
 get_coordinates()
 ```
+While many of these methods are shared, not every class has every one of these methods.
 
 I hope that most of these methods are self-explanatory. What they return might not be as much.
