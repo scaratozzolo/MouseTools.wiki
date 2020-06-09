@@ -25,7 +25,7 @@ pirates.fastpass_times() # Returns a tuple of datetime objects of the current st
 pirates.check_associated_characters()
 pirates.get_number_associated_characters()
 pirates.get_associated_characters()
-pirates.get_associated_characters()
+pirates.get_associated_character_ids()
 
 # Data is gotten as JSON from Disney. You can access the raw data using:
 pirates.get_raw_data() # Returns the data from the global-facility-service
