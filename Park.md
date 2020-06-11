@@ -8,7 +8,7 @@ mk = MouseTools.Park(80007944)
 mk = MouseTools.Park("80007944")
 
 # There are also predefined variables you can use.
-epcot = MouseTools.Park(MouseTools.parks.EPCOT_ID, sync_on_init=True)
+epcot = MouseTools.Park(MouseTools.ids.EPCOT_ID, sync_on_init=True)
 # sync_on_init means sync the database with Disney on object instantiation. Default is True.
 # This parameter is helpful when creating many objects back to back as syncing only once is necessary.
 # Every class has this parameter.
